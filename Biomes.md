@@ -2,7 +2,7 @@ This page is for collecting biomes, whether they're enabled in the pack,
 their weight, their "types" (called flags here) and images for helping create
 balanced biome specific ore generation using CoFH Core.
 
-BROUGHT FROM THE [OBSIDIAN MODPACK WIKI](https://github.com/copygirl/obsidian-Modpack/wiki/Biomes) - INCONSISTENCIES MAY BE PRESENT
+_Brought from the [Obsidian Modpack Wiki](https://github.com/copygirl/obsidian-Modpack/wiki/Biomes) - Inconsistencies may be present._
 
 ### Sources
 
